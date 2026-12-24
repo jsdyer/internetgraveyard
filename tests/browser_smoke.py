@@ -31,6 +31,19 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
         check()
         page.screenshot(path=f'browser-checks/{width}.png',full_page=True)
         if TOOL=='internetgraveyard':
+            page.click('[data-path="buddies"]')
+            assert 'MSN Messenger' in page.inner_text('#detail')
+            page.click('[data-id="aim"]')
+            assert '#service=aim&trail=buddies' in page.url
+            page.reload()
+            page.wait_for_selector('#detail .sources a')
+            assert 'AOL Instant Messenger' in page.inner_text('#detail')
+            page.click('.continuation button')
+            assert 'Yahoo Messenger' in page.inner_text('#detail')
+            page.click('[data-path="communities"]')
+            page.fill('#q','Yahoo Groups')
+            assert page.locator('#items button').count()==2
+            page.click('#reset')
             page.fill('#q','goo.gl')
             assert 'Limited' in page.inner_text('#detail')
             page.click('#reset')

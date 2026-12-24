@@ -1,5 +1,71 @@
 [
   {
+    "id": "yahoo-photos",
+    "name": "Yahoo Photos",
+    "date": "2007-09-20",
+    "outcome": "Closed",
+    "section": "Media",
+    "scope": "Photo transfer decision deadline",
+    "change": "Yahoo retired its photo service in stages and steered users toward Flickr. September 20 was the deadline to choose what to do with a collection.",
+    "after": "Owners could move photos, download them or even order their images on a CD by mail.",
+    "sources": [
+      "https://techcrunch.com/2007/06/14/yahoo-photos-begins-closing-down/"
+    ]
+  },
+  {
+    "id": "aol-hometown",
+    "name": "AOL Hometown",
+    "date": "2008-10-31",
+    "outcome": "Closed",
+    "section": "Publishing",
+    "scope": "Member homepages",
+    "change": "AOL scheduled the shutdown of its personal homepage service for Halloween, the same day its blogging platform was due to close.",
+    "after": "AOL gave members instructions for saving their material. A saved copy still needed another host to put it back on the web.",
+    "sources": [
+      "https://www.wired.com/2008/10/aol-says-goodby/"
+    ]
+  },
+  {
+    "id": "aol-journals",
+    "name": "AOL Journals",
+    "date": "2008-10-31",
+    "outcome": "Closed",
+    "section": "Publishing",
+    "scope": "Member blogs",
+    "change": "AOL set the same closing date for its blogging service and its homepage host, Hometown.",
+    "after": "Four days before the deadline, Google announced a migration tool for moving a journal to Blogger. Authors had to initiate the move.",
+    "sources": [
+      "https://blogger.googleblog.com/2008/10/welcome-aol-journals-users.html",
+      "https://www.wired.com/2008/10/aol-says-goodby/"
+    ]
+  },
+  {
+    "id": "msn-groups",
+    "name": "MSN Groups",
+    "date": "2009-02-21",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Group migration deadline",
+    "change": "Microsoft arranged a way to take online communities to Multiply. This was the announced deadline for a group to move.",
+    "after": "An administrator could take a group to another company’s service. The arrangement depended on someone choosing to migrate the group.",
+    "sources": [
+      "https://techcrunch.com/2008/10/15/confirmed-microsoft-gives-up-on-msn-groups-hands-it-off-to-multiply/"
+    ]
+  },
+  {
+    "id": "yahoo-360",
+    "name": "Yahoo 360°",
+    "date": "2009-07-13",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Social network and blogs",
+    "change": "Yahoo’s blogging network paired journal entries with a friends list. The company set July 13 as the shutdown date after an earlier plan had slipped.",
+    "after": "Yahoo offered to help users move blog posts and friends lists into general Yahoo profiles.",
+    "sources": [
+      "https://techcrunch.com/2009/05/29/the-walking-dead-yahoo-360-officially-closes-again/"
+    ]
+  },
+  {
     "id": "geocities",
     "name": "GeoCities",
     "date": "2009-10-26",
@@ -24,6 +90,124 @@
     "after": "The migration depended on the blogger choosing to move. A WordPress copy was possible for participating authors.",
     "sources": [
       "https://blogs.windows.com/latam/2010/11/30/500-mil-blogs-de-live-spaces-se-mudan-a-wordpress-com/"
+    ]
+  },
+  {
+    "id": "friendster",
+    "name": "Friendster",
+    "date": "2011-05-31",
+    "outcome": "Limited",
+    "section": "Social",
+    "scope": "Original social profiles",
+    "change": "Friendster announced a reset that would clear blogs, photos, comments and groups as it turned toward games.",
+    "after": "The plan kept accounts, friend lists and basic profiles. An export tool offered a way to take other material out first.",
+    "sources": [
+      "https://techcrunch.com/2011/04/26/social-network-pioneer-friendster-to-erase-all-user-photos-blogs-and-more-on-may-31/",
+      "https://techcrunch.com/2011/06/29/from-social-network-pioneer-to-yet-another-gaming-site-friendster-reboots/"
+    ]
+  },
+  {
+    "id": "google-pack",
+    "name": "Google Pack",
+    "date": "2011-09-02",
+    "outcome": "Closed",
+    "section": "Sharing",
+    "scope": "Desktop software bundle",
+    "change": "Google stopped offering the single download that gathered software from Google and other publishers.",
+    "after": "Google pointed users to direct downloads of the individual programs. The bundle’s retirement left those other distribution routes open.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/09/fall-spring-clean.html"
+    ]
+  },
+  {
+    "id": "notebook",
+    "name": "Google Notebook",
+    "date": "2011-09-02",
+    "outcome": "Moved",
+    "section": "Reading",
+    "scope": "Retirement announcement",
+    "change": "Notebook let readers mix links and notes into documents they could share. Google announced a phaseout over the following months.",
+    "after": "Google said it would export the contents to Google Docs automatically. This date marks the announcement.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/09/fall-spring-clean.html"
+    ]
+  },
+  {
+    "id": "sidewiki",
+    "name": "Google Sidewiki",
+    "date": "2011-09-02",
+    "outcome": "Closed",
+    "section": "Publishing",
+    "scope": "Retirement announcement",
+    "change": "Readers could leave public comments alongside pages they visited. Google announced plans to discontinue the service as it shifted its social efforts.",
+    "after": "Google promised authors several months to download their contributions. Its announcement did not set an exact final day.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/09/fall-spring-clean.html"
+    ]
+  },
+  {
+    "id": "google-desktop",
+    "name": "Google Desktop",
+    "date": "2011-09-14",
+    "outcome": "Support ended",
+    "section": "Reading",
+    "scope": "Desktop search and gadgets",
+    "change": "Google set a common cutoff for its local search product, online services, gadgets, plug-ins, developer interfaces and support.",
+    "after": "The announcement covered Google’s product. Local files indexed by the program were separate from its search tools.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/09/fall-spring-clean.html"
+    ]
+  },
+  {
+    "id": "powermeter",
+    "name": "Google PowerMeter",
+    "date": "2011-09-16",
+    "outcome": "Closed",
+    "section": "Reading",
+    "scope": "Home electricity monitoring",
+    "change": "Google retired its web dashboard for watching household electricity use after limited adoption.",
+    "after": "Google offered a way to download readings ahead of retirement, so a history could outlast the dashboard.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/06/update-on-google-health-and-google.html"
+    ]
+  },
+  {
+    "id": "buzz",
+    "name": "Google Buzz",
+    "date": "2011-10-14",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Shutdown announcement",
+    "change": "Google announced that Buzz and its developer interface would close in the following weeks as attention shifted to Google+.",
+    "after": "The plan kept existing posts visible through Google Profiles and available for download in Takeout. October 14 marks the announcement.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/10/fall-sweep.html"
+    ]
+  },
+  {
+    "id": "google-health",
+    "name": "Google Health",
+    "date": "2012-01-01",
+    "outcome": "Closed",
+    "section": "Sharing",
+    "scope": "Original personal record service",
+    "change": "Google set a retirement date for its original consumer record service. The ability to retrieve an existing file followed a separate timetable.",
+    "after": "People could download records through January 1, 2013. That extra year gave users time to retrieve a copy after retirement.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/06/update-on-google-health-and-google.html"
+    ]
+  },
+  {
+    "id": "jaiku",
+    "name": "Jaiku",
+    "date": "2012-01-15",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Status updates",
+    "change": "This early service for posting short updates to friends had joined Google in 2007. Google later set a January 2012 closing date.",
+    "after": "Google said it was working on a data export. The notice describes a plan and gives no guarantee that a particular account was saved.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/10/fall-sweep.html"
     ]
   },
   {
@@ -79,6 +263,32 @@
     ]
   },
   {
+    "id": "msn-messenger",
+    "name": "MSN Messenger",
+    "date": "2013-04-08",
+    "outcome": "Moved",
+    "section": "Chat",
+    "scope": "Windows Live Messenger upgrade in Latin America",
+    "change": "Microsoft’s Latin American team announced that the move from Messenger to Skype had begun. This marks the start of the upgrade in that notice, with no claim of a simultaneous worldwide cutoff.",
+    "after": "After updating to Skype, users could see their Messenger contacts automatically. Consumer Skype later had its own retirement in 2025.",
+    "sources": [
+      "https://blogs.windows.com/latam/2013/04/08/gracias-messenger-bienvenido-skype-la-actualizacin-ha-comenzado/"
+    ]
+  },
+  {
+    "id": "posterous",
+    "name": "Posterous",
+    "date": "2013-04-30",
+    "outcome": "Closed",
+    "section": "Publishing",
+    "scope": "Posterous Spaces and mobile apps",
+    "change": "The team joined Twitter and set April 30 as the last day for its independent blogging platform. Spaces would disappear from public view and editing would stop.",
+    "after": "Bloggers could download their spaces, including pictures, documents and video, before the shutdown.",
+    "sources": [
+      "https://techcrunch.com/2013/02/15/posterous-will-shut-down-on-april-30th-co-founder-garry-tan-launches-posthaven-to-save-your-sites/"
+    ]
+  },
+  {
     "id": "building-maker",
     "name": "Google Building Maker",
     "date": "2013-06-01",
@@ -118,6 +328,19 @@
     ]
   },
   {
+    "id": "nintendo-wifi",
+    "name": "Nintendo Wi-Fi Connection",
+    "date": "2014-05-20",
+    "outcome": "Limited",
+    "section": "Games",
+    "scope": "Marked Nintendo DS and Wii titles in Japan",
+    "change": "Nintendo ended the internet functions of games bearing the blue Wi-Fi Connection mark. The service had begun in 2005.",
+    "after": "Features that worked without the internet could still run. A change to the multiplayer service left offline play intact.",
+    "sources": [
+      "https://support.nintendo.com/jp/information/2014/0227.html"
+    ]
+  },
+  {
     "id": "orkut",
     "name": "Orkut",
     "date": "2014-09-30",
@@ -128,6 +351,45 @@
     "after": "Its Portuguese notice offered profile, post and photo exports until September 2016. That window has passed.",
     "sources": [
       "https://blog.google/intl/pt-br/novidades/iniciativas/adeus-ao-orkut/"
+    ]
+  },
+  {
+    "id": "webmaker",
+    "name": "Mozilla Appmaker and Popcorn Maker",
+    "date": "2015-09-30",
+    "outcome": "Limited",
+    "section": "Creative",
+    "scope": "Last scheduled day for editing",
+    "change": "Mozilla announced that these two Webmaker creation tools would become inaccessible after September 30 as it shifted priorities.",
+    "after": "The plan preserved existing projects for viewing in read-only form. Mozilla also linked the open source code for reuse.",
+    "sources": [
+      "https://blog.mozilla.org/foundation-archive/mozilla-learning/product-update-for-appmaker-and-popcorn-maker/"
+    ]
+  },
+  {
+    "id": "google-code",
+    "name": "Google Code",
+    "date": "2016-01-25",
+    "outcome": "Closed",
+    "section": "Publishing",
+    "scope": "Project hosting",
+    "change": "New project creation had stopped the previous March. Google scheduled a read-only period from August 2015 before ending hosting in January.",
+    "after": "Google offered migration tools and promised downloadable archives of source, issues and wikis through the rest of 2016.",
+    "sources": [
+      "https://opensource.googleblog.com/2015/03/farewell-to-google-code.html"
+    ]
+  },
+  {
+    "id": "picasa",
+    "name": "Picasa Web Albums",
+    "date": "2016-05-01",
+    "outcome": "Moved",
+    "section": "Media",
+    "scope": "Retirement boundary for online albums",
+    "change": "Google said it would begin retiring the album service after May 1. That boundary concerns hosted albums, separate from the Picasa desktop program.",
+    "after": "Google Photos could display and edit existing albums. The transfer left out photo tags, comments and +1s. Google Takeout offered downloads.",
+    "sources": [
+      "https://support.google.com/picasa/answer/6383491"
     ]
   },
   {
@@ -144,6 +406,59 @@
     ]
   },
   {
+    "id": "delicious",
+    "name": "Delicious",
+    "date": "2017-06-15",
+    "outcome": "Limited",
+    "section": "Reading",
+    "scope": "Read-only transition for del.icio.us",
+    "change": "After buying the social bookmarking site, Pinboard’s owner scheduled an end to adding bookmarks and using its developer interface.",
+    "after": "Existing bookmarks were to stay readable. A move to a paid Pinboard account was optional. The purchase and the read-only change happened on separate dates.",
+    "sources": [
+      "https://blog.pinboard.in/2017/06/pinboard_acquires_delicious/"
+    ]
+  },
+  {
+    "id": "gtalk",
+    "name": "Google Talk",
+    "date": "2017-06-26",
+    "outcome": "Moved",
+    "section": "Chat",
+    "scope": "Gmail chat transition",
+    "change": "Google set June 26 as the threshold for moving remaining Gmail chat users to Hangouts, with contractual exceptions. Federation with other providers was due to end that day.",
+    "after": "At the time Google said third-party XMPP clients could still handle one-to-one Hangouts chats. Hangouts later gave way to Google Chat.",
+    "sources": [
+      "https://workspaceupdates.googleblog.com/2017/03/updates-in-g-suite-to-streamline-hangouts-and-gmail.html"
+    ]
+  },
+  {
+    "id": "aim",
+    "name": "AOL Instant Messenger (AIM)",
+    "date": "2017-12-15",
+    "outcome": "Closed",
+    "section": "Chat",
+    "scope": "AIM messaging",
+    "change": "The service that put buddy lists and away messages on millions of desktops signed off in December 2017. AOL’s announcement gave users advance warning in October.",
+    "after": "People with an aim.com email address could still send and receive mail. Losing an instant messaging screen name and losing a mailbox were different risks.",
+    "sources": [
+      "https://techcrunch.com/2017/12/15/aim-is-officially-dead/",
+      "https://directionforward.com/news/2017/aol-instant-messenger-aim-discontinued"
+    ]
+  },
+  {
+    "id": "yahoo-messenger",
+    "name": "Yahoo Messenger",
+    "date": "2018-07-17",
+    "outcome": "Closed",
+    "section": "Chat",
+    "scope": "Instant messages",
+    "change": "Yahoo ended its long-running chat service and pointed interested users toward an experimental group chat app called Squirrel.",
+    "after": "Yahoo offered six months to download chat history. The result was a local file and would not automatically populate a new messaging app.",
+    "sources": [
+      "https://techcrunch.com/2018/06/08/yahoo-messenger-is-shutting-down-on-july-17-redirects-users-to-group-messaging-app-squirrel/"
+    ]
+  },
+  {
     "id": "typekit",
     "name": "Typekit",
     "date": "2018-10-15",
@@ -154,6 +469,19 @@
     "after": "The catalogue continued under a new name and revised Creative Cloud terms. A rebrand can look like a shutdown.",
     "sources": [
       "https://blog.adobe.com/en/publish/2018/10/15/typekit-is-adobe-fonts"
+    ]
+  },
+  {
+    "id": "vine",
+    "name": "Vine archive",
+    "date": "2019",
+    "outcome": "Closed",
+    "section": "Media",
+    "scope": "Full archive and logins",
+    "change": "X dates the disappearance of Vine’s full archive to 2019. This is an archive milestone, separate from the original app’s retirement.",
+    "after": "Its support page says account login and video downloads are no longer available. Individual copies elsewhere are outside this record.",
+    "sources": [
+      "https://help.x.com/en/using-x/vine-faqs"
     ]
   },
   {
@@ -183,16 +511,16 @@
     ]
   },
   {
-    "id": "vine",
-    "name": "Vine archive",
-    "date": "2019",
-    "outcome": "Closed",
-    "section": "Media",
-    "scope": "Full archive and logins",
-    "change": "X dates the disappearance of Vine’s full archive to 2019. This is an archive milestone, separate from the original app’s retirement.",
-    "after": "Its support page says account login and video downloads are no longer available. Individual copies elsewhere are outside this record.",
+    "id": "yahoo-groups-archive",
+    "name": "Yahoo Groups archives",
+    "date": "2019-12-14",
+    "outcome": "Limited",
+    "section": "Social",
+    "scope": "Web access to past posts",
+    "change": "Yahoo set 11:59 p.m. Pacific as the cutoff for viewing archived group content on the web. Groups still had a separate email function.",
+    "after": "Yahoo extended the data request period through January 31, 2020. Removal from public view and permanent deletion followed separate schedules.",
     "sources": [
-      "https://help.x.com/en/using-x/vine-faqs"
+      "https://www.searchenginejournal.com/yahoo-groups-to-fully-shut-down-on-december-15-2020/384313/"
     ]
   },
   {
@@ -248,6 +576,19 @@
     ]
   },
   {
+    "id": "yahoo-groups",
+    "name": "Yahoo Groups",
+    "date": "2020-12-15",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Final shutdown including email",
+    "change": "The discussion service outlived its web archive by a year. Yahoo then set a final cutoff for the site and group email.",
+    "after": "Copies already downloaded or delivered by email were separate from the group address. The old address would no longer distribute messages.",
+    "sources": [
+      "https://www.searchenginejournal.com/yahoo-groups-to-fully-shut-down-on-december-15-2020/384313/"
+    ]
+  },
+  {
     "id": "flash",
     "name": "Adobe Flash Player",
     "date": "2021-01-12",
@@ -258,6 +599,20 @@
     "after": "A stored SWF file and a working player are different things. The block concerned playback in Adobe’s player.",
     "sources": [
       "https://www.adobe.com/products/flashplayer/end-of-life.html"
+    ]
+  },
+  {
+    "id": "yahoo-answers",
+    "name": "Yahoo Answers",
+    "date": "2021-05-04",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Public questions and answers",
+    "change": "The community stopped taking new questions and responses on April 20. The public site was scheduled to close two weeks later.",
+    "after": "A user could request a copy of their own contributions through June 30. That export did not reproduce every answer from other people.",
+    "sources": [
+      "https://9to5mac.com/2021/04/05/yahoo-answers-shutting-down/",
+      "https://www.searchenginejournal.com/yahoo-answers-shutting-down-may-4-content-will-not-be-archived/401553/"
     ]
   },
   {
@@ -365,6 +720,20 @@
     ]
   },
   {
+    "id": "icq",
+    "name": "ICQ",
+    "date": "2024-06-26",
+    "outcome": "Closed",
+    "section": "Chat",
+    "scope": "Instant messaging",
+    "change": "The name sounded like “I seek you.” A message on the home page confirmed that the service had closed nearly 28 years after its 1996 debut.",
+    "after": "The notice directed users to another VK messaging service. An invitation to sign up alone does not establish that contacts or conversations transferred.",
+    "sources": [
+      "https://www.straitstimes.com/tech/pioneering-internet-messenger-icq-shuts-after-28-years",
+      "https://www.pcgamer.com/software/well-miss-you-pioneering-instant-messaging-program-icq-is-finally-shutting-down-after-nearly-30-years/"
+    ]
+  },
+  {
     "id": "xbox360",
     "name": "Xbox 360 Store",
     "date": "2024-07-29",
@@ -427,6 +796,19 @@
     "after": "Mozilla’s original announcement gave readers a later export deadline. A saved link and an independent copy of an article are different records.",
     "sources": [
       "https://blog.mozilla.org/en/mozilla/building-whats-next/"
+    ]
+  },
+  {
+    "id": "glitch",
+    "name": "Glitch",
+    "date": "2025-07-08",
+    "outcome": "Closed",
+    "section": "Publishing",
+    "scope": "Project hosting and profiles",
+    "change": "Glitch announced an end to hosted apps and profiles in July. The project dashboard had a separate deadline.",
+    "after": "The dashboard was scheduled to offer code downloads through the end of 2025. Creators could set up redirects to new homes for their projects.",
+    "sources": [
+      "https://blog.glitch.com/post/changes-are-coming-to-glitch/"
     ]
   },
   {

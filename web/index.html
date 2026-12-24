@@ -42,6 +42,11 @@
 <section id="explore" aria-label="Search archive">
 <div class="filters"><label>Search websites and features<input id="q" type="search" placeholder="Try Skype, RSS or BlackBerry" autocomplete="off"></label><label>What happened?<select id="kind"></select></label><label>Category<select id="cat"></select></label><button id="reset">Reset</button></div>
 <div class="quick"><span>Try</span><button data-open="geocities">GeoCities</button><button data-open="googl">goo.gl</button><button data-open="mixer">Mixer</button><button data-open="typekit">Typekit</button><button id="random">Surprise me</button><button id="jump">View entry ↓</button></div>
+<section class="trails" aria-labelledby="paths-title">
+<h2 id="paths-title">Follow a story</h2>
+<div id="paths"></div>
+<p class="sub" id="pathnote" aria-live="polite"></p>
+</section>
 <figure>
 <figcaption class="row"><strong>Changes by year</strong><span id="period"></span></figcaption>
 <div id="years"></div><p class="sub">Select a bar for that year’s records. Select again to clear it. Counts reflect the filters above.</p>
@@ -57,8 +62,8 @@
 <!-- common-use-links -->
 <section class="methods" id="method">
 <h2>How to read the records</h2>
-<p>Each entry represents one scoped change. Several entries can share a notice. The chart counts records by the year of the stated cutoff or announcement. Where closure happened in stages, the scope identifies the affected part. Dates retain their original precision. This selection does not check the current status of domains. The GeoCities entry includes contemporary reporting and the Library of Congress.</p>
-<p>Reviewed <time id="reviewed">December 23, 2026</time>. Searches run locally in this tab. Only public record identifiers appear in share links. CoolCode counts page opens by tool. Opening a source takes you to its publisher.</p>
+<p>Each entry represents one scoped change. Several entries can share a notice. The chart counts records by the year of the stated cutoff or announcement. Where closure happened in stages, the scope identifies the affected part. Dates retain their original precision. This selection does not check the current status of domains. Sources include company notices, public archives and contemporary reporting. A story groups related changes in date order. A saved copy, an option offered at the time and a service still available today are different things. Historic export deadlines have passed.</p>
+<p>Reviewed <time id="reviewed">December 23, 2026</time>. Searches run locally in this tab. Share links include the record and any selected story. CoolCode counts page opens by tool. Opening a source takes you to its publisher.</p>
 <div class="related"><a href="./data/services.json">Download JSON</a><a href="https://coolcode.ca/webhistory/">Web History ↗</a><a href="https://coolcode.ca/brandtrail/">Brand Trail ↗</a><a href="https://coolcode.ca/streaminghistory/">Streaming History ↗</a><a href="https://coolcode.ca/stillplayable/">Still Playable? ↗</a><a href="https://coolcode.ca/lostcode/">Lost Code ↗</a></div>
 </section></main>
 <footer><a href="https://coolcode.ca/">CoolCode.ca</a> {{ISSUE_LINK}}</footer>

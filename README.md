@@ -10,13 +10,17 @@ Open Mixer to see why a redirect to Facebook Gaming did not automatically move c
 
 ## Data and coverage
 
-Each entry represents one scoped change. Several entries can share a notice. The chart counts records by the year of the stated cutoff or announcement. Where closure happened in stages, the scope identifies the affected part. Dates retain their original precision. This selection does not check the current status of domains. The GeoCities entry includes contemporary reporting and the Library of Congress.
+Each entry represents one scoped change. Several entries can share a notice. The chart counts records by the year of the stated cutoff or announcement. Where closure happened in stages, the scope identifies the affected part. Dates retain their original precision. This selection does not check the current status of domains. Sources include operator announcements, archives and contemporary reporting, particularly for sites whose help centres disappeared. Historical export windows are shown for context.
 
-The curated December 23, 2026 edition has a direct HTTPS source on every entry. Each change is summarized in original wording. The sources can change independently. No live collector runs. A source link opens the publisher’s website. Browser searches run in memory. CoolCode counts aggregate page opens by public tool ID. Only public record identifiers are used in share links.
+The curated December 23, 2026 edition has a direct HTTPS source on every entry. Each change is summarized in original wording. The sources can change independently. No live collector runs. A source link opens the publisher’s website. Browser searches run in memory. CoolCode counts aggregate page opens by public tool ID. Share links carry a public record and optionally a story ID. Search text stays local.
+
+## Follow a story
+
+Start with [Buddy lists](https://coolcode.ca/internetgraveyard/#service=msn-messenger&trail=buddies) to compare a contact migration with an exported conversation. [Personal homepages](https://coolcode.ca/internetgraveyard/#service=aol-hometown&trail=homepages) tracks old hosting providers. [Lost communities](https://coolcode.ca/internetgraveyard/#service=yahoo-groups-archive&trail=communities) distinguishes the Yahoo Groups web archive cutoff from email shutdown. The same record may appear in multiple stories. Each story lists records in date order. Search, year selection and CSV export apply to that subset. Reset restores the full archive.
 
 ## Expand or customize
 
-Edit [the records](web/data/services.json) in the existing format. Use a unique lowercase hyphenated ID, a date in ISO year, month or day precision, the precise event scope and an archival or primary source. Check both the date and the limitations before adding a record. New entries, filters and years populate from the data. Keep existing IDs stable for saved links. Set the default and review date in [settings](web/data/settings.json). Retain prior editions through Git history. Update visible examples and regression checks if their facts change.
+Edit [the records](web/data/services.json) in the existing format. Use a unique lowercase hyphenated ID, a date in ISO year, month or day precision, the precise event scope and an archival or primary source. Check both the date and the limitations before adding a record. New entries, filters and years populate from the data. Keep existing IDs stable for saved links. Set the default and review date in [settings](web/data/settings.json). Add an optional story in settings under "trails" with a stable ID, title, note and service IDs. The app orders the records by date. A story is an editorial grouping and does not imply succession. Retain prior editions through Git history. Update visible examples and regression checks if their facts change.
 
 The static build runs offline with Node 24 and Python 3.12.
 

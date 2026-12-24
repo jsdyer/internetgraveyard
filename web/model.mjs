@@ -12,3 +12,10 @@ export function bins(all,filtered){
  })
 }
 export const subset=(rows,year)=>rows.filter(r=>r.date.startsWith(year)).sort((a,b)=>a.name.localeCompare(b.name))
+
+// Curated paths are subsets. Always use the dates in the underlying records.
+export function itinerary(rows,trail){
+ if(!trail)return rows
+ const included=new Set(trail.services)
+ return rows.filter(r=>included.has(r.id)).sort((a,b)=>a.date.localeCompare(b.date))
+}

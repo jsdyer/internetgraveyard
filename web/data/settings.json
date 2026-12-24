@@ -1,4 +1,73 @@
 {
   "opening": "mixer",
-  "reviewed": "2026-12-23"
+  "reviewed": "2026-12-23",
+  "trails": [
+    {
+      "id": "buddies",
+      "title": "Buddy lists",
+      "note": "Which contacts followed you from Messenger to Skype? Compare that move with a chat log saved to a file.",
+      "services": [
+        "msn-messenger",
+        "gtalk",
+        "aim",
+        "yahoo-messenger",
+        "hangouts",
+        "icq",
+        "skype"
+      ]
+    },
+    {
+      "id": "homepages",
+      "title": "Personal homepages",
+      "note": "Follow the options for a site owner, from copying files and moving a blog to leaving a redirect behind.",
+      "services": [
+        "aol-hometown",
+        "aol-journals",
+        "geocities",
+        "spaces",
+        "posterous",
+        "google-code",
+        "glitch"
+      ]
+    },
+    {
+      "id": "communities",
+      "title": "Lost communities",
+      "note": "What happens to an entire conversation when each person can only take their own contributions? Follow the two stages of Yahoo Groups.",
+      "services": [
+        "msn-groups",
+        "yahoo-360",
+        "friendster",
+        "orkut",
+        "google-plus",
+        "yahoo-groups-archive",
+        "yahoo-groups",
+        "yahoo-answers"
+      ]
+    },
+    {
+      "id": "copies",
+      "title": "Saving a copy",
+      "note": "Compare what an export kept, from photos on a CD to subscriptions in a file, and see which details stayed behind.",
+      "services": [
+        "yahoo-photos",
+        "wave",
+        "reader",
+        "picasa",
+        "delicious",
+        "pocket"
+      ]
+    },
+    {
+      "id": "offline",
+      "title": "Still usable offline",
+      "note": "What could you still do with a game, a website editor or a whiteboard when its online service ended?",
+      "services": [
+        "nintendo-wifi",
+        "muse",
+        "firefox-notes",
+        "jamboard"
+      ]
+    }
+  ]
 }

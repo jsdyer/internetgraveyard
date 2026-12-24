@@ -23,3 +23,21 @@ test('new year, repeated years and zero years',()=>{
  assert.equal(subset(d,'2030')[0].name,'New')
  assert.equal(groups.reduce((s,g)=>s+g[1],0),d.length)
 })
+import {itinerary} from '../web/model.mjs'
+const settings=JSON.parse(readFileSync('web/data/settings.json'))
+test('story IDs and services are unique, linked and sorted by change date',()=>{
+ assert.equal(settings.trails.length,new Set(settings.trails.map(t=>t.id)).size)
+ for(const trail of settings.trails){
+   const ids=itinerary(rows,trail)
+   assert.ok(ids.length>1)
+   assert.equal(ids.length,trail.services.length)
+   assert.deepEqual(ids.map(r=>r.date),ids.map(r=>r.date).sort())
+ }
+ const chat=settings.trails.find(t=>t.id==='buddies')
+ assert.equal(itinerary(rows,chat)[0].id,'msn-messenger')
+ assert.deepEqual(itinerary([...rows,{id:'earlier',date:'2006'}],{services:['aim','earlier']}).map(r=>r.id),['earlier','aim'])
+})
+test('separate Yahoo Groups milestones survive filtering',()=>{
+ const groups=filter(rows,'Yahoo Groups').filter(r=>r.name.startsWith('Yahoo Groups'))
+ assert.deepEqual(groups.map(r=>[r.outcome,r.date]),[['Limited','2019-12-14'],['Closed','2020-12-15']])
+})
