@@ -1,7 +1,14 @@
-// Keep transformations separate from the DOM so they can be tested directly.
-export function cleanLines(text) {
-  if (typeof text !== 'string') throw new TypeError('Expected text');
-  const lines = text.split(/\r\n|\r|\n/).map(line => line.trim()).filter(Boolean);
-  const unique = [...new Set(lines)];
-  return { text: unique.join('\n'), count: unique.length, removed: lines.length - unique.length };
+export function filter(rows,q='',kind='',category=''){
+ const words=q.trim().toLowerCase().split(/\s+/)
+ return rows.filter(r=>(!kind||kind===r.outcome)&&(!category||category===r.section)&&
+ words.every(w=>[r.name,r.section,r.change,r.after,r.scope,r.date].join(' ').toLowerCase().includes(w)))
 }
+export function bins(all,filtered){
+ const years=all.map(r=>Number(r.date.slice(0,4)))
+ const start=Math.min(...years)
+ return Array.from({length:Math.max(...years)-start+1},(_,i)=>{
+   const year=String(i+start)
+   return [year,filtered.filter(r=>r.date.startsWith(year)).length]
+ })
+}
+export const subset=(rows,year)=>rows.filter(r=>r.date.startsWith(year)).sort((a,b)=>a.name.localeCompare(b.name))

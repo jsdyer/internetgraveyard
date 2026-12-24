@@ -1,16 +1,26 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
+  "id": "internetgraveyard",
+  "title": "Internet Graveyard",
+  "description": "Find out what happened to an old website or app. Trace shutdowns, redirects and surviving features back to the original notices.",
+  "category": "explorers",
+  "tags": [
+    "internet history",
+    "websites",
+    "shutdowns",
+    "redirects",
+    "social media",
+    "software",
+    "archives",
+    "Skype",
+    "Google Reader"
+  ],
   "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "url": "/internetgraveyard/",
+  "source": "https://github.com/jsdyer/internetgraveyard",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Selected service changes from dated first-party notices and public archives. Each record identifies the affected feature, scope and date precision."
   }
 }

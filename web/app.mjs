@@ -1,40 +1,61 @@
-import { cleanLines } from './model.mjs';
-const input = document.querySelector('#input');
-const output = document.querySelector('#output');
-const status = document.querySelector('#status');
-const copy = document.querySelector('#copy');
-function update() {
-  const result = cleanLines(input.value);
-  output.value = result.text;
-  status.textContent = result.count
-    ? `${result.count} unique ${result.count === 1 ? 'line' : 'lines'}. ${result.removed} ${result.removed === 1 ? 'duplicate' : 'duplicates'} removed.`
-    : 'Paste one item per line or restore the example.';
-  copy.disabled = result.count === 0;
+import {$,node,button,json,options,copy,csv,readable,sources,selectRecord,trouble} from './ui.mjs'
+import {filter,bins,subset} from './model.mjs'
+async function start(){
+ const [rows,cfg]=await Promise.all([json('services'),json('settings')])
+ $('reviewed').textContent=readable(cfg.reviewed)
+ const unique=k=>[...new Set(rows.map(r=>r[k]))].sort()
+ options('kind',unique('outcome'),'Any change')
+ options('cat',unique('section'),'Any type')
+ let year='',matches=[],chosen=null
+ const box=$('detail')
+ function show(r,go=false){
+  box.replaceChildren();chosen=r
+  history.replaceState(null,'',r?'#service='+r.id:location.pathname)
+  if(!r){box.append(node('h2','No results'),node('p','Try a shorter search or clear the filters.'));$('ticker').textContent='NO MATCH';return}
+  $('ticker').textContent=r.outcome.toUpperCase()+' / '+r.date.slice(0,4)
+  const line=node('div',null,'row')
+  line.append(node('b',r.outcome,'badge'),node('span',readable(r.date),'mono'))
+  const after=node('div',null,'after')
+  after.append(node('h3','What survived?'),node('p',r.after))
+  const act=node('div',null,'actions')
+  const idx=matches.indexOf(r)
+  if(matches.length>1)act.append(button('← Previous',()=>show(matches[(idx+matches.length-1)%matches.length],true)),button('Next →',()=>show(matches[(idx+1)%matches.length],true)))
+  act.append(copy(),button('↑ Search',()=>$('q').focus(),'back'))
+  box.append(line,node('h2',r.name),node('div',r.section+' / '+r.scope,'mono'),node('p',r.change),after,node('h3','Read the record'),sources(r),act)
+  selectRecord(r.id,go)
+ }
+ function render(id,go=false){
+  const found=filter(rows,$('q').value,$('kind').value,$('cat').value)
+  const groups=bins(rows,found)
+  const high=Math.max(1,...groups.map(g=>g[1]))
+  $('years').replaceChildren(...groups.map(([y,n])=>{
+    const b=button(String(n),()=>{year=year===y?'':y;render();$('years').querySelector('[data-year="'+y+'"]').focus({preventScroll:true})})
+    b.dataset.year=y;b.disabled=!n
+    b.setAttribute('aria-label',y+' · '+n+' changes');b.setAttribute('aria-pressed',String(year===y))
+    const i=node('i');i.style.height=n/high*100+'%'
+    b.append(i,node('span',y));return b
+  }))
+  $('period').textContent=year?'Showing '+year:groups[0][0]+' – '+groups.at(-1)[0]
+  matches=subset(found,year)
+  $('count').textContent=matches.length+' of '+rows.length+' records'
+  $('jump').disabled=$('csv').disabled=$('random').disabled=!matches.length
+  $('items').replaceChildren(...matches.map(r=>{
+    const b=button(r.name,()=>show(r,true))
+    b.dataset.id=r.id;b.append(node('small',r.date.slice(0,4)+' · '+r.outcome+' · '+r.section));return b
+  }))
+  show(matches.find(r=>r.id===id)||matches[0],go)
+ }
+ function reset(id,go=false){
+   $('kind').value=$('cat').value=$('q').value=year=''
+   render(id||cfg.opening,go)
+ }
+ $('q').oninput=$('kind').onchange=$('cat').onchange=()=>{year='';render()}
+ $('reset').onclick=()=>reset()
+ $('jump').onclick=()=>selectRecord(chosen.id,true)
+ $('random').onclick=()=>{const a=matches.filter(r=>r!==chosen);show(a[Math.floor(Math.random()*a.length)]||chosen,true)}
+ $('csv').onclick=()=>csv('internet-graveyard',matches,['name','date','section','outcome','scope','change','after','sources'])
+ document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>reset(b.dataset.open,true))
+ function read(){reset(new URLSearchParams(location.hash.slice(1)).get('service'))}
+ addEventListener('hashchange',read);read()
 }
-input.addEventListener('input', update);
-document.querySelector('#sample').addEventListener('click', () => {
-  input.value = input.defaultValue;
-  update();
-});
-document.querySelector('#clear').addEventListener('click', () => {
-  input.value = '';
-  update();
-  input.focus();
-});
-if (navigator.clipboard && window.isSecureContext) {
-  copy.hidden = false;
-  copy.disabled = true;
-  copy.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(output.value);
-      status.textContent = 'Result copied.';
-    } catch {
-      output.focus();
-      output.select();
-      status.textContent = 'Copy was unavailable. The result is selected so you can copy it manually.';
-    }
-  });
-}
-if (input.value) update();
-// Namespace future preference storage as coolcode:<tool-id>:<key>.
-// Do not persist pasted text or uploads by default.
+start().catch(e=>{trouble();console.error(e)})

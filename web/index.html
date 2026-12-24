@@ -1,40 +1,65 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="internetgraveyard">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="{{DESCRIPTION}}">
+<title>Look up closed websites and see what survived · CoolCode</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+{{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<a class="skip" href="#explore">Skip to controls</a>
+<div class="wrap">
+<div class="top"><a href="https://coolcode.ca/">← CoolCode.ca</a><b>{{TITLE}}</b><a href="{{SOURCE_URL}}">Source ↗</a></div>
+<main>
+<div class="hero">
+<div>
+<div class="mono">Internet Graveyard &nbsp; / &nbsp; Public archive</div>
+<h1>Where did<br>that site go?</h1>
+<p class="intro">Find an old favourite. See when it disappeared, what moved elsewhere and which parts survived.</p>
+{{COMMITMENTS}}
+</div>
+<div class="terminal" aria-hidden="true">
+<div class="titlebar">Lost + found.exe <span>_ □ ×</span></div>
+<svg viewBox="0 0 395 172" role="presentation">
+<defs><pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><rect fill="#26456e" width="2" height="2"/></pattern></defs>
+<path fill="url(#dots)" d="M0 0H395V172H0Z"/>
+<g fill="#fae469"><path d="M39 28h6v7h7v6h-7v7h-6v-7h-7v-6h7Zm285 3h4v6h6v4h-6v6h-4v-6h-6v-4h6Zm-39 81h5v5h6v5h-6v5h-5v-5h-5v-5h5Z"/><path d="M93 20h4v4h-4Zm-43 90h4v4h-4Zm223-66h4v4h-4Zm82 76h4v4h-4Z"/></g>
+<path fill="#4ce3bc" d="M161 131h72v7h-72z"/>
+<path fill="#b5ffe2" stroke="#091429" stroke-width="5" d="M155 111V61h9V46h12V35h42v11h14v15h8v50h-12v-10h-17v10h-23v-10h-19v10Z"/>
+<path fill="#091429" d="M173 58h9v17h-9Zm31 0h9v17h-9Zm-17 24h13v6h-13Z"/>
+<path fill="#f692ab" d="M163 77h11v6h-11Zm50 0h11v6h-11Z"/>
+<g stroke="#d4dbf3" stroke-width="7" fill="none" stroke-dasharray="6 5"><path d="M24 80h42m261 0h44"/></g>
+<path fill="#fff8bd" d="M62 61h25v9h15v7h17v8h-17v8H87v9H62ZM332 61h-25v9h-15v7h-17v8h17v8h15v9h25Z"/>
+<rect x="117" y="148" width="157" height="5" rx="2" fill="#1b546b"/>
+</svg>
+<div class="terminalbottom">STATUS &nbsp; • &nbsp; <span id="ticker">LOOKING UP RECORDS</span></div>
+</div></div>
+<section id="explore" aria-label="Search archive">
+<div class="filters"><label>Search websites and features<input id="q" type="search" placeholder="Try Skype, RSS or BlackBerry" autocomplete="off"></label><label>What happened?<select id="kind"></select></label><label>Category<select id="cat"></select></label><button id="reset">Reset</button></div>
+<div class="quick"><span>Try</span><button data-open="geocities">GeoCities</button><button data-open="googl">goo.gl</button><button data-open="mixer">Mixer</button><button data-open="typekit">Typekit</button><button id="random">Surprise me</button><button id="jump">View entry ↓</button></div>
+<figure>
+<figcaption class="row"><strong>Changes by year</strong><span id="period"></span></figcaption>
+<div id="years"></div><p class="sub">Select a bar for that year’s records. Select again to clear it. Counts reflect the filters above.</p>
+</figure>
+<div class="desk">
+<div class="list"><div class="row"><strong id="count" role="status">Loading…</strong><button id="csv">Export CSV</button></div><div id="items"></div></div>
+<article id="detail" tabindex="-1"><h2>Mixer</h2><p>Its 2020 redirect sent visitors to Facebook Gaming. <a href="https://news.xbox.com/en-us/2020/06/22/bringing-more-players-into-our-gaming-vision/">Read the Xbox notice</a>.</p></article>
+</div>
+</section>
+
+<noscript>Enable JavaScript to browse these records, or <a href="./data/services.json">open the dataset</a>.</noscript>
+<p id="error" role="alert"></p>
+<!-- common-use-links -->
+<section class="methods" id="method">
+<h2>How to read the records</h2>
+<p>Each entry represents one scoped change. Several entries can share a notice. The chart counts records by the year of the stated cutoff or announcement. Where closure happened in stages, the scope identifies the affected part. Dates retain their original precision. This selection does not check the current status of domains. The GeoCities entry includes contemporary reporting and the Library of Congress.</p>
+<p>Reviewed <time id="reviewed">December 23, 2026</time>. Searches run locally in this tab. Only public record identifiers appear in share links. CoolCode counts page opens by tool. Opening a source takes you to its publisher.</p>
+<div class="related"><a href="./data/services.json">Download JSON</a><a href="https://coolcode.ca/webhistory/">Web History ↗</a><a href="https://coolcode.ca/brandtrail/">Brand Trail ↗</a><a href="https://coolcode.ca/streaminghistory/">Streaming History ↗</a><a href="https://coolcode.ca/stillplayable/">Still Playable? ↗</a><a href="https://coolcode.ca/lostcode/">Lost Code ↗</a></div>
+</section></main>
+<footer><a href="https://coolcode.ca/">CoolCode.ca</a> {{ISSUE_LINK}}</footer>
+</div></body></html>

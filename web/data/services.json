@@ -1,0 +1,458 @@
+[
+  {
+    "id": "geocities",
+    "name": "GeoCities",
+    "date": "2009-10-26",
+    "outcome": "Closed",
+    "section": "Publishing",
+    "scope": "Yahoo hosting outside Japan",
+    "change": "Personal homepages once lived in neighbourhoods like Area51. The original service went dark in 2009.",
+    "after": "Archive Team preserved part of the collection. The Library of Congress describes an archive of 51,000 MIDI tracks alone.",
+    "sources": [
+      "https://www.theguardian.com/technology/blog/2009/oct/26/geocities-dead-but-not-lost",
+      "https://blogs.loc.gov/thesignal/2014/01/interface-exhibition-artwork-geocities-deleted-city-and-the-future-of-interfaces-to-digital-collections/"
+    ]
+  },
+  {
+    "id": "spaces",
+    "name": "Windows Live Spaces",
+    "date": "2011-03",
+    "outcome": "Moved",
+    "section": "Publishing",
+    "scope": "Microsoft blogs",
+    "change": "Microsoft set a March deadline for moving personal blogs from Spaces to WordPress.com.",
+    "after": "The migration depended on the blogger choosing to move. A WordPress copy was possible for participating authors.",
+    "sources": [
+      "https://blogs.windows.com/latam/2010/11/30/500-mil-blogs-de-live-spaces-se-mudan-a-wordpress-com/"
+    ]
+  },
+  {
+    "id": "friend-connect",
+    "name": "Google Friend Connect",
+    "date": "2012-03-01",
+    "outcome": "Limited",
+    "section": "Social",
+    "scope": "Sites outside Blogger",
+    "change": "Webmasters could once paste in a widget to add members and social features to their own pages.",
+    "after": "Google specifically excluded Blogger sites from this retirement.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/11/more-spring-cleaning-out-of-season.html"
+    ]
+  },
+  {
+    "id": "wave",
+    "name": "Google Wave",
+    "date": "2012-04-30",
+    "outcome": "Closed",
+    "section": "Chat",
+    "scope": "Hosted collaboration",
+    "change": "Conversations doubled as shared editable documents. Editing ended January 31 before the full shutdown.",
+    "after": "Google offered a PDF export during the read-only interval. PDFs preserved text without the live collaboration.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/11/more-spring-cleaning-out-of-season.html"
+    ]
+  },
+  {
+    "id": "knol",
+    "name": "Knol",
+    "date": "2012-05-01",
+    "outcome": "Closed",
+    "section": "Publishing",
+    "scope": "Public articles",
+    "change": "Authors could publish signed explanatory articles. Public viewing ended after April 30.",
+    "after": "Downloads and migration to WordPress continued during a separate export window ending October 1, 2012.",
+    "sources": [
+      "https://googleblog.blogspot.com/2011/11/more-spring-cleaning-out-of-season.html"
+    ]
+  },
+  {
+    "id": "google-video",
+    "name": "Google Video",
+    "date": "2012-08-20",
+    "outcome": "Moved",
+    "section": "Media",
+    "scope": "Hosted videos",
+    "change": "The deadline to choose what happened to remaining uploads came three years after new uploads ended.",
+    "after": "Google planned to move the remaining hosted files to YouTube as private videos. A copy could outlive its public URL.",
+    "sources": [
+      "https://blog.google/company-news/inside-google/company-announcements/spring-cleaning-in-summer/"
+    ]
+  },
+  {
+    "id": "building-maker",
+    "name": "Google Building Maker",
+    "date": "2013-06-01",
+    "outcome": "Closed",
+    "section": "Creative",
+    "scope": "Web modelling tool",
+    "change": "People used aerial images to build 3D models for Google Earth and Maps.",
+    "after": "The retirement notice still pointed model makers to the 3D Warehouse for exporting their work.",
+    "sources": [
+      "https://blog.google/company-news/inside-google/company-announcements/a-second-spring-of-cleaning/"
+    ]
+  },
+  {
+    "id": "reader",
+    "name": "Google Reader",
+    "date": "2013-07-01",
+    "outcome": "Closed",
+    "section": "Reading",
+    "scope": "RSS reader",
+    "change": "The service collected website updates in a single inbox. Google cited declining use after an eight-year run.",
+    "after": "RSS survived. During the exit window, readers could export their subscription lists through Google Takeout.",
+    "sources": [
+      "https://blog.google/company-news/inside-google/company-announcements/a-second-spring-of-cleaning/"
+    ]
+  },
+  {
+    "id": "igoogle",
+    "name": "iGoogle",
+    "date": "2013-11-01",
+    "outcome": "Closed",
+    "section": "Reading",
+    "scope": "Personal dashboard",
+    "change": "Visitors could fill a personal start page with weather, headlines and small gadgets.",
+    "after": "The retirement applied to the dashboard. The search engine was separate.",
+    "sources": [
+      "https://blog.google/company-news/inside-google/company-announcements/spring-cleaning-in-summer/"
+    ]
+  },
+  {
+    "id": "orkut",
+    "name": "Orkut",
+    "date": "2014-09-30",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Social network",
+    "change": "Google retired the network and announced a separate archive of public communities.",
+    "after": "Its Portuguese notice offered profile, post and photo exports until September 2016. That window has passed.",
+    "sources": [
+      "https://blog.google/intl/pt-br/novidades/iniciativas/adeus-ao-orkut/"
+    ]
+  },
+  {
+    "id": "windows-essentials",
+    "name": "Windows Essentials 2012",
+    "date": "2017-01-10",
+    "outcome": "Support ended",
+    "section": "Creative",
+    "scope": "Windows 10",
+    "change": "Movie Maker, Live Mail, Photo Gallery and other tools came in one downloadable package.",
+    "after": "Microsoft ended support and downloads for the bundle. This date does not establish when a local project stopped opening.",
+    "sources": [
+      "https://support.microsoft.com/en-au/windows/apps/support-for-windows-essentials-apps"
+    ]
+  },
+  {
+    "id": "typekit",
+    "name": "Typekit",
+    "date": "2018-10-15",
+    "outcome": "Renamed",
+    "section": "Creative",
+    "scope": "Subscription font service",
+    "change": "The Typekit name disappeared when Adobe combined its font plans under Adobe Fonts.",
+    "after": "The catalogue continued under a new name and revised Creative Cloud terms. A rebrand can look like a shutdown.",
+    "sources": [
+      "https://blog.adobe.com/en/publish/2018/10/15/typekit-is-adobe-fonts"
+    ]
+  },
+  {
+    "id": "hipchat",
+    "name": "Hipchat Cloud and Stride",
+    "date": "2019-02-15",
+    "outcome": "Closed",
+    "section": "Chat",
+    "scope": "Hosted chat and APIs",
+    "change": "Atlassian gave developers a February 15 service cutoff for two workplace chat products.",
+    "after": "Its announcement covered hosted services and developer access. It did not set the lifetime of independent local exports.",
+    "sources": [
+      "https://community.developer.atlassian.com/t/less-than-30-days-until-stride-and-hipchat-cloud-are-discontinued/26540"
+    ]
+  },
+  {
+    "id": "google-plus",
+    "name": "Google+",
+    "date": "2019-04-02",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Personal accounts",
+    "change": "Google switched off the consumer social network and deleted its consumer pages and content.",
+    "after": "The shutdown applied to the personal version. The organization version followed a different timetable.",
+    "sources": [
+      "https://support.google.com/chat/answer/14087009"
+    ]
+  },
+  {
+    "id": "vine",
+    "name": "Vine archive",
+    "date": "2019",
+    "outcome": "Closed",
+    "section": "Media",
+    "scope": "Full archive and logins",
+    "change": "X dates the disappearance of Vine’s full archive to 2019. This is an archive milestone, separate from the original app’s retirement.",
+    "after": "Its support page says account login and video downloads are no longer available. Individual copies elsewhere are outside this record.",
+    "sources": [
+      "https://help.x.com/en/using-x/vine-faqs"
+    ]
+  },
+  {
+    "id": "muse",
+    "name": "Adobe Muse",
+    "date": "2020-03-26",
+    "outcome": "Support ended",
+    "section": "Creative",
+    "scope": "Website editor",
+    "change": "New features stopped in March 2018. Technical support for the visual website editor lasted two more years.",
+    "after": "Adobe said installed copies could still open and edit sites, with future compatibility left uncertain.",
+    "sources": [
+      "https://helpx.adobe.com/ca/muse/kb/adobe-muse-end-of-service.html"
+    ]
+  },
+  {
+    "id": "mixer",
+    "name": "Mixer",
+    "date": "2020-07-22",
+    "outcome": "Redirected",
+    "section": "Media",
+    "scope": "Streaming website and apps",
+    "change": "Xbox chose to close its live streaming service. On July 22, Mixer sites and apps began pointing to Facebook Gaming.",
+    "after": "Viewers followed a redirect. Creators could choose whether to join the other platform. A redirect alone does not transfer an account.",
+    "sources": [
+      "https://news.xbox.com/en-us/2020/06/22/bringing-more-players-into-our-gaming-vision/amp/"
+    ]
+  },
+  {
+    "id": "firefox-send",
+    "name": "Firefox Send",
+    "date": "2020-09-17",
+    "outcome": "Closed",
+    "section": "Sharing",
+    "scope": "Decision announced",
+    "change": "Mozilla took the file-sharing service offline over the summer and confirmed in September that it would stay offline.",
+    "after": "The date marks the published decision. The outage started earlier.",
+    "sources": [
+      "https://blog.mozilla.org/blogarchive/blog/2020/09/17/update-on-firefox-send-and-firefox-notes/"
+    ]
+  },
+  {
+    "id": "firefox-notes",
+    "name": "Firefox Notes",
+    "date": "2020-11",
+    "outcome": "Limited",
+    "section": "Sharing",
+    "scope": "Android and sync",
+    "change": "Mozilla scheduled the retirement of its Android notes app and sync service for early November.",
+    "after": "The desktop extension could still access existing local notes at the time, without further maintenance.",
+    "sources": [
+      "https://blog.mozilla.org/blogarchive/blog/2020/09/17/update-on-firefox-send-and-firefox-notes/"
+    ]
+  },
+  {
+    "id": "flash",
+    "name": "Adobe Flash Player",
+    "date": "2021-01-12",
+    "outcome": "Blocked",
+    "section": "Creative",
+    "scope": "Playback in Flash Player",
+    "change": "Adobe began blocking content inside Flash Player after the December 2020 support cutoff.",
+    "after": "A stored SWF file and a working player are different things. The block concerned playback in Adobe’s player.",
+    "sources": [
+      "https://www.adobe.com/products/flashplayer/end-of-life.html"
+    ]
+  },
+  {
+    "id": "lockwise",
+    "name": "Firefox Lockwise",
+    "date": "2021-12-13",
+    "outcome": "Moved",
+    "section": "Sharing",
+    "scope": "Standalone mobile app",
+    "change": "Mozilla ended support for the standalone Android and iOS apps and removed the option to reinstall them.",
+    "after": "Password management lived on inside the Firefox browsers.",
+    "sources": [
+      "https://support.mozilla.org/en-US/kb/end-of-support-firefox-lockwise"
+    ]
+  },
+  {
+    "id": "blackberry",
+    "name": "BlackBerry legacy services",
+    "date": "2022-01-04",
+    "outcome": "Closed",
+    "section": "Chat",
+    "scope": "BlackBerry OS, BlackBerry 10 and PlayBook",
+    "change": "BlackBerry decommissioned network services for these devices. It warned that even basic functions could become unreliable.",
+    "after": "The notice names specific legacy platforms. It does not describe a shutdown of every product with a BlackBerry logo.",
+    "sources": [
+      "https://www.blackberry.com/en/secure-communications/support/end-of-life"
+    ]
+  },
+  {
+    "id": "ie11",
+    "name": "Internet Explorer 11",
+    "date": "2022-06-15",
+    "outcome": "Support ended",
+    "section": "Reading",
+    "scope": "Desktop app on specified Windows 10 versions",
+    "change": "Microsoft retired its standalone browser on selected Windows 10 versions and later disabled it through an Edge update.",
+    "after": "Edge included an Internet Explorer compatibility mode for organizations using legacy websites.",
+    "sources": [
+      "https://blogs.windows.com/windowsexperience/2022/06/15/internet-explorer-11-has-retired-and-is-officially-out-of-support-what-you-need-to-know/"
+    ]
+  },
+  {
+    "id": "hangouts",
+    "name": "Google Hangouts",
+    "date": "2022-11",
+    "outcome": "Moved",
+    "section": "Chat",
+    "scope": "Consumer messaging",
+    "change": "After a period when both products worked, Google moved remaining Hangouts users to Google Chat.",
+    "after": "Google said most conversations moved automatically and recommended exporting a copy before the switch.",
+    "sources": [
+      "https://blog.google/products-and-platforms/products/workspace/hangouts-to-chat/"
+    ]
+  },
+  {
+    "id": "stadia",
+    "name": "Stadia",
+    "date": "2023-01-18",
+    "outcome": "Closed",
+    "section": "Games",
+    "scope": "Final play date",
+    "change": "Players could stream titles from their libraries through January 18, the last day in the notice.",
+    "after": "Google announced refunds for Stadia store game and add-on purchases and qualifying hardware bought through the Google Store.",
+    "sources": [
+      "https://blog.google/products-and-platforms/products/stadia/message-on-stadia-streaming-strategy/"
+    ]
+  },
+  {
+    "id": "eshop",
+    "name": "Nintendo eShop",
+    "date": "2023-03-27",
+    "outcome": "Limited",
+    "section": "Games",
+    "scope": "Wii U and Nintendo 3DS purchases",
+    "change": "New purchases and new free downloads stopped on two console families.",
+    "after": "Nintendo distinguished buying a game from downloading a prior purchase and obtaining updates. The Switch store was outside this closure.",
+    "sources": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/"
+    ]
+  },
+  {
+    "id": "netflix-dvd",
+    "name": "Netflix DVD",
+    "date": "2023-09-29",
+    "outcome": "Closed",
+    "section": "Media",
+    "scope": "US disc shipments",
+    "change": "Netflix shipped its final DVDs by mail, ending the red-envelope rental business.",
+    "after": "The disc operation ended independently of the streaming catalogue.",
+    "sources": [
+      "https://about.netflix.com/en/news/netflix-dvd-the-final-season"
+    ]
+  },
+  {
+    "id": "hubs",
+    "name": "Mozilla Hubs",
+    "date": "2024-05-31",
+    "outcome": "Closed",
+    "section": "Social",
+    "scope": "Mozilla-hosted virtual rooms",
+    "change": "Mozilla ended subscriptions, access to its demo server and creation of Hubs Cloud instances.",
+    "after": "The notice describes hosted services. It does not establish the fate of every independent installation.",
+    "sources": [
+      "https://support.mozilla.org/en-US/kb/end-support-mozilla-hubs"
+    ]
+  },
+  {
+    "id": "xbox360",
+    "name": "Xbox 360 Store",
+    "date": "2024-07-29",
+    "outcome": "Limited",
+    "section": "Games",
+    "scope": "Console store and online Marketplace",
+    "change": "Microsoft stopped new purchases of games and add-ons through the old storefronts.",
+    "after": "Owners retained access to previously bought games. Multiplayer still depended on each publisher’s servers.",
+    "sources": [
+      "https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/"
+    ]
+  },
+  {
+    "id": "jamboard",
+    "name": "Jamboard",
+    "date": "2024-10-01",
+    "outcome": "Limited",
+    "section": "Sharing",
+    "scope": "55-inch whiteboards",
+    "change": "Google ended fleet management and moved the boards into unlicensed mode.",
+    "after": "The screen could still serve as an offline whiteboard. Drive saving and board-based Meet calls stopped.",
+    "sources": [
+      "https://support.google.com/a/users/answer/13342662"
+    ]
+  },
+  {
+    "id": "skype",
+    "name": "Skype",
+    "date": "2025-05-05",
+    "outcome": "Moved",
+    "section": "Chat",
+    "scope": "Personal Skype",
+    "change": "Microsoft retired consumer Skype and directed users to Teams Free. The date covered both free and paying users.",
+    "after": "Skype for Business had its own schedule. Features such as SMS and call forwarding ended with the consumer service.",
+    "sources": [
+      "https://support.microsoft.com/en-us/skype/skype-is-retiring-in-may-2025-what-you-need-to-know"
+    ]
+  },
+  {
+    "id": "fakespot",
+    "name": "Fakespot",
+    "date": "2025-07-01",
+    "outcome": "Closed",
+    "section": "Reading",
+    "scope": "Website, apps and extensions",
+    "change": "Mozilla withdrew the product-review checker. Its built-in Firefox Review Checker had already closed on June 10.",
+    "after": "The browser feature and standalone products had separate dates even though the underlying service was related.",
+    "sources": [
+      "https://blog.mozilla.org/en/mozilla/building-whats-next/"
+    ]
+  },
+  {
+    "id": "pocket",
+    "name": "Pocket",
+    "date": "2025-07-08",
+    "outcome": "Closed",
+    "section": "Reading",
+    "scope": "Reader app and saved links",
+    "change": "Mozilla stopped the read-later service and cancelled recurring subscriptions.",
+    "after": "Mozilla’s original announcement gave readers a later export deadline. A saved link and an independent copy of an article are different records.",
+    "sources": [
+      "https://blog.mozilla.org/en/mozilla/building-whats-next/"
+    ]
+  },
+  {
+    "id": "googl",
+    "name": "goo.gl",
+    "date": "2025-08-25",
+    "outcome": "Limited",
+    "section": "Sharing",
+    "scope": "Previously flagged short links",
+    "change": "Google narrowed a planned general shutdown to inactive links that had already displayed a warning.",
+    "after": "Its revised notice preserved actively used links. The date is the announced cutoff for affected links only.",
+    "sources": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/googl-link-shortening-update/"
+    ]
+  },
+  {
+    "id": "workplace",
+    "name": "Workplace from Meta",
+    "date": "2026-05",
+    "outcome": "Closed",
+    "section": "Chat",
+    "scope": "Workplace product",
+    "change": "Meta’s product page dates the closure of its internal communications service to May 2026.",
+    "after": "The announcement is specific to Workplace and only gives the month.",
+    "sources": [
+      "https://www.meta.com/workplace/"
+    ]
+  }
+]
