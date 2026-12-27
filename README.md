@@ -6,7 +6,14 @@ Find out what happened to an old website or app. Trace shutdowns, redirects and 
 
 <!-- coolcode:guide -->
 Open Mixer to see why a redirect to Facebook Gaming did not automatically move creator accounts. Compare it with Skype, which offered a move to Teams, or Typekit, which became Adobe Fonts. Select a year to inspect matching records and open the original notices.
+Check **Xbox 360 Store**, then open **Halo Wars** in Still Playable? to see why the store closure and a change to multiplayer had different dates. Compare game editions or paste a list of titles to check together.
 <!-- /coolcode:guide -->
+
+## Game services
+
+[Still Playable?](https://coolcode.ca/internetgraveyard/stillplayable/) shares this build and keeps its original counter for the game section. The old address forwards the selected record and comparison. A visit is included once in Internet Graveyard's total.
+
+The [section source](merged/stillplayable/) came from [this revision](https://github.com/jsdyer/stillplayable/commit/b2d5df12cc567781dfbbeaac140041c8f57bcfdf). Follow its [edition notes](merged/stillplayable/README.md) from that folder to update the publisher records. Keep previous record IDs for shared links. Run the parent tests and build below, then push to main here to publish both sections. Neither archive requires a scheduled import.
 
 ## Data and coverage
 

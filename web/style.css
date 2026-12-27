@@ -45,3 +45,7 @@ article p{margin:9px 0 15px}.badge{background:#153044;color:#fffade;display:inli
 .continuation b{font-size:.87rem}
 @media(max-width:760px){.trails{padding-left:9px}#paths button{font-size:.8rem;padding:6px 8px}}
 @media print{.trails,.continuation{display:none}}
+
+.games-link{display:inline-flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center;padding:.6rem .9rem;color:#091429;background:#ffe482;font-weight:800;border-radius:4px;text-decoration:none}
+.games-link span{font-size:.9rem;font-weight:600}
+.games-link:hover,.games-link:focus-visible{background:#fff;color:#091429;text-decoration:underline}

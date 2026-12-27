@@ -6,6 +6,8 @@ from pathlib import Path
 import re
 import shutil
 import tempfile
+import subprocess
+import sys
 from urllib.parse import urlsplit
 
 from navigation import finish_navigation
@@ -130,6 +132,10 @@ def build(root=ROOT):
             (directory / "index.html").write_text(body, encoding="utf-8")
         if is_coolcode(tool):
             finish_navigation(stage)
+        if root == ROOT and tool["id"] == "internetgraveyard":
+            games = root / "merged" / "stillplayable"
+            subprocess.run([sys.executable, "scripts/build.py"], cwd=games, check=True)
+            shutil.copytree(games / "dist", stage / "stillplayable")
         (stage / ".nojekyll").touch()
         if output.exists():
             shutil.rmtree(output)

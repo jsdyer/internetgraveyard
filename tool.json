@@ -1,7 +1,7 @@
 {
   "id": "internetgraveyard",
   "title": "Internet Graveyard",
-  "description": "Find out what happened to an old website or app. Trace shutdowns, redirects and surviving features back to the original notices.",
+  "description": "Find out what happened to a website, app or game. Check which features survived a shutdown and compare game editions.",
   "category": "media",
   "tags": [
     "internet history",
@@ -12,7 +12,19 @@
     "software",
     "archives",
     "Skype",
-    "Google Reader"
+    "Google Reader",
+    "Still Playable?",
+    "stillplayable",
+    "game servers",
+    "offline games",
+    "console",
+    "online services",
+    "Rock Band",
+    "Halo",
+    "Forza",
+    "offline",
+    "shutdown",
+    "Unreal Tournament"
   ],
   "icon": "scan-search",
   "url": "/internetgraveyard/",
@@ -21,6 +33,6 @@
   "access": "browser",
   "data_info": {
     "mode": "reference",
-    "detail": "Selected service changes from dated first-party notices and public archives. Each record identifies the affected feature, scope and date precision."
+    "detail": "Dated service notices, public archives and game publisher records document closures, migrations and remaining play options by edition."
   }
 }

@@ -17,6 +17,11 @@ async function start(){
   line.append(node('b',r.outcome,'badge'),node('span',readable(r.date),'mono'))
   const after=node('div',null,'after')
   after.append(node('h3','What survived?'),node('p',r.after))
+  if(r.section==='Games'){
+   const game=node('a',r.id==='xbox360'?'What changed for Halo Wars on Xbox 360? →':'Check play options for individual games →')
+   game.href='./stillplayable/'+(r.id==='xbox360'?'#record=halo-wars-xbox-360':'')
+   after.append(game)
+  }
   const act=node('div',null,'actions')
   const idx=matches.indexOf(r)
   if(matches.length>1)act.append(button('← Previous',()=>show(matches[(idx+matches.length-1)%matches.length],true)),button('Next →',()=>show(matches[(idx+1)%matches.length],true)))

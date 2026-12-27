@@ -1,0 +1,27 @@
+{
+  "id": "stillplayable",
+  "title": "Still Playable?",
+  "description": "Check one game or a whole list. Compare editions, retired online features and offline options after a shutdown or delisting.",
+  "category": "media",
+  "tags": [
+    "game servers",
+    "offline games",
+    "console",
+    "online services",
+    "Rock Band",
+    "Halo",
+    "Forza",
+    "offline",
+    "shutdown",
+    "Unreal Tournament"
+  ],
+  "icon": "gamepad-2",
+  "url": "/stillplayable/",
+  "source": "https://github.com/jsdyer/stillplayable",
+  "hosting": "project",
+  "access": "browser",
+  "data_info": {
+    "mode": "reference",
+    "detail": "Selected service changes by platform, feature and date from official game publisher notices."
+  }
+}
